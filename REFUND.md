@@ -8,6 +8,7 @@
 - Nâng cấp Pro → Pro+ là quy đổi ngày, không hoàn chênh lệch.
 - Sự cố thanh toán (thiếu, thừa, nhầm, trùng, tiền đã trừ mà gói không bật): báo trong **7 ngày kể từ ngày chuyển** tới **gausgear.nd@gmail.com**, người bán bật gói hoặc quy đổi thành ngày sử dụng; trả lại tiền thừa khi bạn yêu cầu rõ.
 - AI ngừng hơn 7 ngày liên tục do lỗi của người bán: bù ngày. Người bán ngừng hẳn dịch vụ: báo trước 30 ngày, gói năm còn hơn 30 ngày được trả phần còn lại theo tỷ lệ.
+- Ủng hộ tác giả là tự nguyện, **không hoàn lại**, trừ khi chuyển nhầm số tiền rõ ràng và báo trong 7 ngày (mục 8).
 
 Chính sách này áp dụng cho gói Pro và Pro+ mua bằng chuyển khoản trong app Windows. Người bán: **Ngô Văn Tiến Dũng**. Email hỗ trợ: **gausgear.nd@gmail.com** (thông tin người bán đầy đủ: Điều khoản sử dụng, mục 1).
 
@@ -84,5 +85,13 @@ Không cần gửi mã gói `SPC-…` đầy đủ. Thông tin trong thư chỉ 
 
 - Bù ngày hay quy đổi thành ngày không làm thay đổi mã gói: các máy đang dùng mã không phải nhập lại.
 - Khi người bán trả lại phần thời gian còn lại (mục 3, ngừng hẳn dịch vụ), mã gói **hết hiệu lực từ ngày ngừng**; phần thời gian đã dùng không được trả lại.
+
+## 8. Ủng hộ tác giả
+
+Mục **Ủng hộ tác giả** (tab Cài đặt) nhận chuyển khoản tùy tâm với nội dung **UNG HO TAC GIA**. Khoản ủng hộ là **tự nguyện**, không phải mua gói: **không đổi lấy gói, lượt AI hay quyền lợi nào**, không bật gói, và **không hoàn lại**.
+
+Ngoại lệ duy nhất: **chuyển nhầm số tiền rõ ràng** (ví dụ gõ thừa một số 0). Báo trong **7 ngày kể từ ngày chuyển** tới **gausgear.nd@gmail.com**, tiêu đề **"Ủng hộ chuyển nhầm"**, kèm ảnh biên lai (thời gian, số tiền, mã giao dịch) và số tiền bạn định ủng hộ. Phần chuyển nhầm được trả về **đúng tài khoản đã chuyển**, **trừ phí chuyển khoản** nếu ngân hàng thu, theo thời hạn ở mục 6.
+
+Muốn mua gói, dùng mục **Gói của bạn** (nội dung chuyển khoản có mã đơn `DH…`). Khoản ủng hộ không được đổi thành gói sau khi đã chuyển.
 
 Chính sách này không làm mất các quyền của bạn theo Luật Bảo vệ quyền lợi người tiêu dùng.

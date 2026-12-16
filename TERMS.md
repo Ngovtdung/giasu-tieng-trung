@@ -1,6 +1,6 @@
 # Điều khoản sử dụng
 
-*Hiệu lực từ ngày 26/9/2026. Văn bản này do người bán (một cá nhân) tự soạn, không phải văn bản của công ty hay luật sư, và có thể được cập nhật (xem mục 15).*
+*Hiệu lực từ ngày 3/10/2026 (thay bản 26/9/2026; điểm mới ở mục 11: liên kết tiếp thị của mục Gợi ý mua và ghi nguồn tranh Noto Emoji trong đề thi thử). Văn bản này do người bán (một cá nhân) tự soạn, không phải văn bản của công ty hay luật sư, và có thể được cập nhật (xem mục 15).*
 
 Tóm tắt:
 
@@ -110,7 +110,8 @@ Khi có vi phạm, hoặc khi thanh toán gian lận, bị ngân hàng yêu cầ
   - Thứ tự nét chữ (Tập viết): dữ liệu từ [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), bắt nguồn từ phông chữ Arphic theo **Arphic Public License**; thư viện vẽ nét [Hanzi Writer](https://github.com/chanind/hanzi-writer) (MIT).
   - Giọng đọc mẫu (khi bạn tải gói âm thanh): âm thanh do máy tạo bằng [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) (Apache-2.0), từ giọng mẫu trong bộ AISHELL-3 (Apache-2.0) hoặc giọng thu riêng có đồng ý của người đọc.
   - Nhãn cấp từ vựng "Thi 2026": chỉ lấy dữ kiện (chữ, pinyin, cấp) từ đề cương thi HSK mới của cơ quan tổ chức thi; app không chứa nội dung khác của đề cương.
-  - Danh sách đầy đủ và toàn văn giấy phép nằm trong thư mục dữ liệu của app (`NGUON_DU_LIEU.md`, `ARPHICPL.TXT`).
+  - Tranh trong đề thi thử: emoji [Noto Emoji](https://github.com/googlefonts/noto-emoji) của Google, giấy phép **Apache-2.0** (đã rút gọn tệp, hình không đổi).
+  - Danh sách đầy đủ và toàn văn giấy phép nằm trong thư mục dữ liệu của app (`NGUON_DU_LIEU.md`, `ARPHICPL.TXT`, `NOTO_EMOJI_LICENSE.txt`).
 - HSK, HSKK và tên các nhà cung cấp AI là nhãn hiệu của chủ sở hữu tương ứng; app không liên kết với cơ quan tổ chức thi HSK hay các nhà cung cấp AI.
 
 ## 11. Dịch vụ của bên thứ ba và gián đoạn
@@ -119,6 +120,7 @@ Khi có vi phạm, hoặc khi thanh toán gian lận, bị ngân hàng yêu cầ
 - Việc báo tiền về dựa vào **SePay** và ngân hàng; khi các dịch vụ này chậm, gói có thể bật muộn hơn.
 - Người bán cố gắng khôi phục sớm nhất có thể và báo tình trạng trong app khi gián đoạn kéo dài. Với gói trả phí, **không bù** khi gián đoạn **dưới 72 giờ liên tục**, khi gián đoạn do bên thứ ba ngoài tầm kiểm soát của người bán (nhà cung cấp AI, Cloudflare, ngân hàng, đường truyền), khi bảo trì có báo trước, hoặc do mất mạng và lỗi trên máy của bạn. AI không dùng được **hơn 7 ngày liên tục vì lỗi của người bán** thì bạn được **bù số ngày** bị ảnh hưởng theo Chính sách hoàn tiền (mục 3 của chính sách đó, kể cả cách tính với gián đoạn ngắn hơn).
 - Khi AI gián đoạn, các phần học không dùng AI vẫn chạy bình thường.
+- **Gợi ý mua** (nếu bản app của bạn có mục Gợi ý mua): đây là **liên kết tiếp thị (affiliate)** tới sàn thương mại điện tử; nếu bạn mua qua liên kết, người bán có thể nhận hoa hồng từ sàn, giá bạn trả không đổi. App không bán các sản phẩm này và không nhận thanh toán cho chúng: việc mua bán là giao dịch giữa bạn với sàn và nhà bán hàng trên sàn; đơn hàng, giao hàng, đổi trả, bảo hành theo chính sách của sàn. Người bán chọn gợi ý theo đánh giá riêng, không bảo đảm chất lượng, giá hay tình trạng còn hàng.
 
 ## 12. Thay đổi hoặc ngừng dịch vụ
 
