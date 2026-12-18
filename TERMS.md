@@ -1,6 +1,6 @@
 # Điều khoản sử dụng
 
-*Hiệu lực từ ngày 3/10/2026 (thay bản 26/9/2026; điểm mới ở mục 11: liên kết tiếp thị của mục Gợi ý mua và ghi nguồn tranh Noto Emoji trong đề thi thử). Văn bản này do người bán (một cá nhân) tự soạn, không phải văn bản của công ty hay luật sư, và có thể được cập nhật (xem mục 15).*
+*Hiệu lực từ ngày 18/12/2026 (thay bản 3/10/2026; điểm mới: đoạn báo trước thay đổi từ bản 7.0.0 ở mục 3). Văn bản này do người bán (một cá nhân) tự soạn, không phải văn bản của công ty hay luật sư, và có thể được cập nhật (xem mục 15).*
 
 Tóm tắt:
 
@@ -42,6 +42,8 @@ Khi hỏi về gói hay đơn hàng, hãy ghi **mã đơn `DH…`** (có trong n
 - Dịch vụ dành cho cá nhân tự học. Muốn dùng cho lớp học, trung tâm hay doanh nghiệp, hãy liên hệ người bán trước.
 - Gói **Pro+** chạy trên **luồng riêng** của máy chủ trung gian: dùng cùng mô hình AI với Pro, có hạn mức riêng của gói và được ưu tiên khi máy chủ đông (không bảo đảm lúc nào cũng trả lời ngay). Mã gói Pro+ còn gọi là **Key Pro+**: đó là một mã gói `SPC-…` như mọi mã gói khác (mục 6), không phải khóa của nhà cung cấp AI.
 - App không nhận khóa (API key) của nhà cung cấp AI do người dùng tự gắn: mọi câu hỏi AI, ở mọi gói, đều đi qua máy chủ trung gian của người bán.
+
+**Thay đổi từ bản 7.0.0, áp dụng từ ngày 20/01/2027:** bài học, bài luyện, đề thi và nghĩa tiếng Việt của từ được tải từ máy chủ của người bán khi bạn mở, nên cần có mạng. Phần học này vẫn miễn phí. Để chống sao chép hàng loạt, mỗi máy và mỗi mạng có giới hạn số bài khác nhau được mở, cao hơn nhiều so với nhu cầu học thường ngày. Khi máy chủ gián đoạn, bạn chưa mở được bài mới; tiến độ và thẻ trên máy không bị mất. Nếu không đồng ý, bạn có thể tiếp tục dùng bản trước 7.0.0 để học không cần mạng; các bản đó không còn được cập nhật.
 
 ## 4. AI có thể sai
 

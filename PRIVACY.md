@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư
 
-*Hiệu lực từ ngày 15/12/2026 (thay bản 3/10/2026; điểm mới: app không còn nhận hồ sơ gia sư (người dạy thật) nên bỏ phần này; Gia sư AI không đổi). Văn bản này do người bán (một cá nhân) tự soạn theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân (Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và các văn bản hướng dẫn) và có thể được cập nhật (xem mục 13).*
+*Hiệu lực từ ngày 18/12/2026 (thay bản 15/12/2026; điểm mới: lịch sử hỏi đáp và luyện nói trên máy, cách xóa toàn bộ và nhật ký lỗi app.log, và đoạn báo trước thay đổi từ bản 7.0.0 ở mục 3). Văn bản này do người bán (một cá nhân) tự soạn theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân (Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và các văn bản hướng dẫn) và có thể được cập nhật (xem mục 13).*
 
 Tóm tắt:
 
@@ -29,6 +29,7 @@ Căn cứ xử lý:
 
 - Sổ từ, lịch sử ôn, lịch sử hỏi đáp, bài đọc, tiến độ giáo trình, cài đặt, lựa chọn đồng ý dùng AI, nhật ký lỗi của app.
 - Trên Windows: thư mục `%USERPROFILE%\.spchina`. Trên điện thoại: bộ nhớ riêng của app.
+- **Lịch sử hỏi đáp và luyện nói**: nằm trên máy bạn. Trên Windows là tệp thường trong thư mục dữ liệu của app, nên người dùng được tài khoản Windows của bạn có thể đọc. Trên điện thoại nằm trong bộ nhớ riêng của app. Tắt **Cài đặt → Lịch sử hỏi đáp → Lưu lịch sử** thì phiên mới không được lưu: mở phiên khác thì không xem lại được, đóng app là mất hẳn.
 - Mã gói (kể cả Key Pro+, tức mã gói Pro+): trên Windows nằm trong kho mật khẩu của hệ điều hành (máy không có kho mật khẩu thì nằm trong thư mục dữ liệu ở trên); trên điện thoại nằm trong bộ nhớ riêng của app.
 - **Mã cài đặt**: một chuỗi ngẫu nhiên app tạo ra khi lần đầu cần gọi máy chủ trung gian (dùng AI, mở mục Gói của bạn hoặc gửi góp ý), không chứa thông tin về bạn hay về thiết bị. Trên Windows nó nằm trong file `install_id` ở thư mục dữ liệu trên.
 - **Bản sao lưu dữ liệu học** (Cài đặt → Sao lưu dữ liệu học) là file bạn tự tải về và tự giữ; app không gửi file này đi đâu. File chứa sổ từ, lịch sử ôn, tiến độ giáo trình (không có lịch sử hỏi đáp, mã gói hay mã cài đặt): cất nơi riêng tư như mọi tài liệu cá nhân.
@@ -58,6 +59,8 @@ Máy chủ trung gian của người bán chạy trên Cloudflare và lưu:
 Máy chủ **không lưu**: tên, số điện thoại, email, số tài khoản và tên người chuyển tiền, nội dung chuyển khoản gốc, thông tin thẻ, nội dung câu hỏi và câu trả lời AI (trừ phần bạn tự gửi kèm báo lỗi, mục 6), dữ liệu học của bạn. Mã gói chỉ được lưu dưới dạng mã băm, người khác không dựng lại được mã gốc từ đó.
 
 Người bán không dùng các dữ liệu trên để lập hồ sơ về bạn và không ra quyết định tự động gây ảnh hưởng pháp lý với bạn; việc chặn khi vượt hạn mức hay có dấu hiệu lạm dụng chỉ dựa trên bộ đếm nêu trên và bạn có thể yêu cầu người bán xem lại (mục 14).
+
+**Thay đổi từ bản 7.0.0, áp dụng từ ngày 20/01/2027:** khi bạn mở bài, máy chủ nhận mã cài đặt, địa chỉ IP, phiên bản app và mã của bài. Máy chủ giữ danh sách bài đã mở trong ngày theo mã cài đặt và theo địa chỉ mạng, chỉ để tính giới hạn; danh sách bị xóa ở lượt gọi đầu tiên sau 7 giờ sáng hôm sau, sau đó chỉ giữ số lượt còn lại của địa chỉ mạng, tối đa khoảng 8 giờ. Máy chủ không nhận điểm, đáp án, tiến độ hay thẻ của bạn.
 
 ## 4. Câu hỏi gửi AI
 
@@ -134,7 +137,7 @@ Người bán không bán, không cho thuê dữ liệu và không dùng dữ li
 
 Theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền: **được biết** việc xử lý (chính sách này); **đồng ý hoặc không đồng ý**; **rút lại sự đồng ý**; **xem** (truy cập) và **yêu cầu cung cấp** dữ liệu về bạn; **chỉnh sửa**; **yêu cầu xóa**; **hạn chế** hoặc **phản đối** việc xử lý; **khiếu nại, tố cáo, khởi kiện** và **yêu cầu bồi thường** theo quy định. Cách thực hiện:
 
-- **Dữ liệu trên máy của bạn**: bạn tự xem, sửa và xóa. Trên Windows: tắt app rồi xóa thư mục `%USERPROFILE%\.spchina`; bấm Gói của bạn → Gỡ máy này để xóa mã gói (kể cả Key Pro+) khỏi máy. Trên điện thoại: bấm Gỡ máy này, rồi xóa dữ liệu app trong cài đặt của điện thoại hoặc gỡ app.
+- **Dữ liệu trên máy của bạn**: bạn tự xem, sửa và xóa. Xóa riêng lịch sử hỏi đáp: Cài đặt → Lịch sử hỏi đáp → Xóa toàn bộ lịch sử chat. Trên Windows, lệnh này cũng làm rỗng nhật ký lỗi app.log. Lệnh này không xóa được bản sao do Windows File History, OneDrive hoặc bạn tự chép. Trên Windows: tắt app rồi xóa thư mục `%USERPROFILE%\.spchina`; bấm Gói của bạn → Gỡ máy này để xóa mã gói (kể cả Key Pro+) khỏi máy. Trên điện thoại: bấm Gỡ máy này, rồi xóa dữ liệu app trong cài đặt của điện thoại hoặc gỡ app.
 - **Rút lại đồng ý cho việc gửi câu hỏi tới AI**: ngừng dùng các tính năng AI, hoặc xóa dữ liệu app để app hỏi lại từ đầu. Việc rút lại không ảnh hưởng tới những lượt đã xử lý trước đó. Các phần học không dùng AI không gửi nội dung học của bạn lên máy chủ.
 - **Phản đối hoặc hạn chế xử lý**: người bán không dùng dữ liệu để tiếp thị hay lập hồ sơ, nên ngoài những gì cần cho dịch vụ không có việc xử lý nào khác. Không muốn máy chủ đếm lượt hay giữ gói cho máy của bạn nữa: bấm Gỡ máy này và ngừng dùng AI; muốn xóa cả dữ liệu đã lưu thì gửi yêu cầu như dưới đây.
 - **Dữ liệu trên máy chủ**: máy chủ không biết bạn là ai, nên cần thông tin để tìm đúng dữ liệu. Gửi email tới **gausgear.nd@gmail.com** kèm **mã đơn `DH…`** (có trong nội dung chuyển khoản) hoặc, nếu chưa mua gói, mã cài đặt của máy (file `install_id` trong thư mục dữ liệu, mục 2) để yêu cầu xem, sửa hoặc xóa. Người bán xóa những gì không bắt buộc phải giữ (ví dụ danh sách máy đang dùng mã, mức dùng, ngày bắt đầu dùng thử); chứng từ giao dịch được giữ tới hết thời hạn ở mục 8. Sau khi xóa, gói còn hạn vẫn giữ nguyên nhưng mọi máy phải nhập lại mã gói.
